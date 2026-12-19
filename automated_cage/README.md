@@ -67,8 +67,8 @@ Taken from the technical manual.
 ## Schematics
  
 The schematics and PCB drawings are in the technical manual
-([`docs/MANUAL TÉCNICO JAULA.pdf`](docs/MANUAL TÉCNICO JAULA.pdf), figures 11 to
-16). Notes on the cage board:
+([Technical manual](docs/MANUAL%20T%C3%89CNICO%20JAULA.pdf), figures 11 to 16) 
+Notes on the cage board:
  
 - Five IRFZ44N channels switch the loads: three with a 1 kΩ gate resistor and a
   50 kΩ pull-down (connectors J1, J2 and J3) and two with a 10 kΩ gate resistor
