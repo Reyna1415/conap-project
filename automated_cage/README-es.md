@@ -70,8 +70,7 @@ Tomados del manual técnico.
 ## Esquemáticos
  
 Los esquemáticos y los diseños de PCB están en el manual técnico
-([`docs/MANUAL TÉCNICO JAULA.pdf`](docs/MANUAL TÉCNICO JAULA.pdf), imágenes 11 a
-16). Notas sobre la placa de la jaula:
+([Manual técnico](docs/MANUAL%20T%C3%89CNICO%20JAULA.pdf), imágenes 11 al 16) Notas sobre la placa de la jaula:
  
 - Cinco canales con IRFZ44N conmutan las cargas: tres con resistencia de
   compuerta de 1 kΩ y pull-down de 50 kΩ (conectores J1, J2 y J3) y dos con
@@ -92,8 +91,8 @@ Los esquemáticos y los diseños de PCB están en el manual técnico
  
 ## Documentación
  
-- [Manual de usuario](docs/MANUAL DE USUARIO JAULA.pdf)
-- [Manual técnico](docs/MANUAL TÉCNICO JAULA.pdf)
+- [Manual de usuario](docs/MANUAL%20DE%20USUARIO%20JAULA.pdf)
+- [Manual técnico](docs/MANUAL%20T%C3%89CNICO%20JAULA.pdf)
  
 ## Estructura del módulo
  
