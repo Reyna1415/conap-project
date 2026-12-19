@@ -89,9 +89,9 @@ The schematics and PCB drawings are in the technical manual
  
 ## Documentation
  
-- [User manual](docs/MANUAL DE USUARIO JAULA.pdf) (Spanish)
-- [Technical manual](docs/MANUAL TÉCNICO JAULA.pdf) (Spanish)
- 
+- [User manual](docs/MANUAL%20DE%20USUARIO%20JAULA.pdf) (Spanish)
+- [Technical manual](docs/MANUAL%20T%C3%89CNICO%20JAULA.pdf) (Spanish)
+
 ## Structure of this module
  
 ```
